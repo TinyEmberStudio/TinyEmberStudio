@@ -6,7 +6,7 @@ Godot 4 assets for fantasy dungeon games, made by a tiny studio and tested in re
 
 | Pack | What you get |
 |---|---|
-| [Dungeon Characters 2.0](https://pimlo.itch.io/dungeon-characters) | 13 rigged fantasy characters, real five-finger hands, 24 animations each, GLB + FBX |
+| [Dungeon Characters 2.0](https://pimlo.itch.io/dungeon-characters) | 12 rigged fantasy humanoids with real five-finger hands and 24 animations each, plus a giant rat. GLB + FBX |
 | [Dungeon Combat Kit](https://pimlo.itch.io/dungeon-combat-kit-godot) | Player controller, enemy AI, hitboxes, health bars, combat sounds, playable arena |
 | [Dungeon Loot Kit](https://pimlo.itch.io/dungeon-loot-kit-godot) | Chests, loot tables, inventory, equipment, merchant |
 | [Fantasy RPG Props](https://pimlo.itch.io/fantasy-rpg-props) | 40 3D props with inventory icons |

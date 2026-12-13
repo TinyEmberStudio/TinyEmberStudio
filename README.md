@@ -1,16 +1,19 @@
-## Hi there 👋
+### Tiny Ember Studio
 
-<!--
-**TinyEmberStudio/TinyEmberStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Godot 4 assets for fantasy dungeon games, made by a tiny studio and tested in real projects.
 
-Here are some ideas to get you started:
+**Play first:** [Dungeon Delve](https://pimlo.itch.io/dungeon-delve), a free two-minute browser dungeon built entirely from our packs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Pack | What you get |
+|---|---|
+| [Dungeon Characters 2.0](https://pimlo.itch.io/dungeon-characters) | 13 rigged fantasy characters, real five-finger hands, 24 animations each, GLB + FBX |
+| [Dungeon Combat Kit](https://pimlo.itch.io/dungeon-combat-kit-godot) | Player controller, enemy AI, hitboxes, health bars, combat sounds, playable arena |
+| [Dungeon Loot Kit](https://pimlo.itch.io/dungeon-loot-kit-godot) | Chests, loot tables, inventory, equipment, merchant |
+| [Fantasy RPG Props](https://pimlo.itch.io/fantasy-rpg-props) | 40 3D props with inventory icons |
+| [Dungeon Starter Pack](https://pimlo.itch.io/dungeon-starter-pack) | Free: animated characters, props and a training yard |
+
+**Free on GitHub:** [dungeon-combat-core](https://github.com/TinyEmberStudio/dungeon-combat-core), the MIT core of the combat kit (Health, Hitbox, Hurtbox, DamageNumbers).
+
+Follow along: [itch.io](https://pimlo.itch.io) · [Bluesky](https://bsky.app/profile/tinyemberstudio.bsky.social) · [YouTube](https://www.youtube.com/@tinyemberstudios) · [TikTok](https://www.tiktok.com/@tinyemberstudio)
+
+<sub>We use AI tools openly (Meshy for meshes, Claude for code, generated audio) and disclose it on every product page.</sub>
